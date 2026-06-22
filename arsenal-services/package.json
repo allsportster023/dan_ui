@@ -10,7 +10,7 @@
   "author": "Ben Slaughter",
   "license": "ISC",
   "dependencies": {
-    "better-sqlite3": "^7.4.3",
+    "better-sqlite3": "^7.6.2",
     "cors": "^2.8.5",
     "express": "^4.17.1",
     "express-prettify": "^0.1.1",
